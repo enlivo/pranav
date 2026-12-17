@@ -1,0 +1,29 @@
+{
+  "updated": "Rewritten for donations — the Foundation's existing Refund Policy was e-commerce boilerplate (gift cards, CDs/DVDs, shipping) with no donation-specific content to adapt. See QUESTIONS.md.",
+  "sections": [
+    {
+      "heading": "Donations are generally final",
+      "body": [
+        "As a charitable trust, donations made to Pranav Foundation are not treated like a retail purchase or sale — there is no “item” to return, and funds are typically allocated to an active programme soon after a donation is reconciled. For that reason, donations are generally non-refundable once processed."
+      ]
+    },
+    {
+      "heading": "Mistaken, duplicate or fraudulent payments",
+      "body": [
+        "If you believe a donation was made in error — a duplicate charge, an incorrect amount, or a technical fault during an online payment — please contact us within 7 days of the transaction with your payment reference and the date of the donation. We'll look into it and, where appropriate, arrange a correction or refund through the original payment method."
+      ]
+    },
+    {
+      "heading": "Recurring donations",
+      "body": [
+        "If you've set up a recurring donation, you may cancel it at any time by contacting us; we'll stop future charges from the next billing cycle onward. We cannot always reverse a payment that has already been processed."
+      ]
+    },
+    {
+      "heading": "How to reach us",
+      "body": [
+        "Write to info@pranavfoundation.org or call us (see Contact Us) with your donation details, and we'll respond as soon as we can."
+      ]
+    }
+  ]
+}

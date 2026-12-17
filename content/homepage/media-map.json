@@ -1,0 +1,107 @@
+{
+  "hero-zoom": {
+    "src": "/homepage/photos/bridge-archway.webp",
+    "grade": "A",
+    "ratio": "4 / 5",
+    "focal": "50% 38%",
+    "alt": "Marigold-decorated archway at the opening of the Pranava Sethu footbridge over the Umble River, Athyadi",
+    "source": "general/pranava-sethu-bridging-the-gap-and-transforming-lives-in-athyadi__B_P_2457.jpg",
+    "credit": "Pranav Foundation, Pranava Sethu bridge opening, Athyadi, 2024"
+  },
+  "parallax-field": {
+    "src": "/homepage/photos/bridge-wide.webp",
+    "grade": "A",
+    "ratio": "21 / 9",
+    "focal": "50% 55%",
+    "alt": "Villagers and Pranav Foundation volunteers crossing the newly built Pranava Sethu suspension footbridge over a forest stream",
+    "source": "general/pranava-sethu-bridging-the-gap-and-transforming-lives-in-athyadi__B_P_2349-scaled.jpg",
+    "credit": "Pranav Foundation, Pranava Sethu bridge opening, Athyadi, 2024"
+  },
+  "feature-card": {
+    "src": "/homepage/photos/feature-classroom.webp",
+    "grade": "B",
+    "ratio": "4 / 5",
+    "focal": "50% 68%",
+    "alt": "Students at a government school assembly hall during the inauguration of a Pranav Foundation Smart Shala digital classroom",
+    "source": "education/digital-classroom-janatha-vidylaya-bhatkala-u-k-dist__2-5.png",
+    "credit": "Pranav Foundation, Smart Shala digital classroom inauguration, Bhatkala"
+  },
+  "latest-1": {
+    "src": "/homepage/photos/latest-pranava-sethu.webp",
+    "grade": "B",
+    "ratio": "4 / 3",
+    "focal": "50% 45%",
+    "alt": "The Pranava Sethu footbridge spanning the Umble River in a forest setting",
+    "slug": "pranava-sethu-bridging-the-gap-and-transforming-lives-in-athyadi",
+    "title": "Pranava Sethu: Bridging the Gap and Transforming Lives in Athyadi",
+    "date": "2024-08-26",
+    "tag": "Disaster Relief"
+  },
+  "latest-2": {
+    "src": "/homepage/photos/latest-womens-day.webp",
+    "grade": "B",
+    "ratio": "4 / 3",
+    "focal": "50% 35%",
+    "alt": "International Women's Day 2024 event photo",
+    "slug": "international-womens-day-2024",
+    "title": "International Women's Day - 2024",
+    "date": "2024-03-16",
+    "tag": "Community"
+  },
+  "latest-3": {
+    "src": "/homepage/photos/latest-wash-awareness.webp",
+    "grade": "B",
+    "ratio": "4 / 3",
+    "focal": "50% 40%",
+    "alt": "WASH awareness session in a Kodagu district government school",
+    "slug": "wash-awareness-in-kodagu-district-govt-schools-on-the-occasion-of-international-womens-day",
+    "title": "WASH Awareness in Kodagu District Govt Schools",
+    "date": "2024-03-08",
+    "tag": "Education"
+  },
+  "whatwedo-health": {
+    "src": "/homepage/photos/whatwedo-health.webp",
+    "grade": "B",
+    "ratio": "16 / 9",
+    "focal": "50% 55%",
+    "alt": "Free medical and eyewear camp held on the occasion of Gurudev Sri Sri Ravishankar's birthday",
+    "source": "health/free-medical-camp-on-the-occasion-of-the-birth-day-of-shri-shri-ravishankar-guruji__IMG-20220513-WA0005.jpg",
+    "credit": "Pranav Foundation"
+  },
+  "whatwedo-education": {
+    "src": "/homepage/photos/whatwedo-education.webp",
+    "grade": "A",
+    "ratio": "16 / 9",
+    "focal": "50% 45%",
+    "alt": "Inauguration of a Pranav Foundation Smart Shala digital classroom at Janata Vidyalaya, Murudeshwara",
+    "source": "education/digital-classroom-janatha-vidylaya-bhatkala-u-k-dist__3-4.png",
+    "credit": "Pranav Foundation"
+  },
+  "whatwedo-environment": {
+    "src": "/homepage/photos/whatwedo-environment.webp",
+    "grade": "A",
+    "ratio": "16 / 9",
+    "focal": "50% 60%",
+    "alt": "Installing an RO drinking water plant at a government school",
+    "source": "environment/clean-water-initiative-ro-water-plants__20230419_131949-scaled.jpg",
+    "credit": "Pranav Foundation"
+  },
+  "whatwedo-culture": {
+    "src": "/homepage/photos/whatwedo-culture.webp",
+    "grade": "A",
+    "ratio": "16 / 9",
+    "focal": "50% 55%",
+    "alt": "A Yakshagana performer on stage at a Pranav Foundation-supported cultural event",
+    "source": "culture/our-culture-pride-india-namma-bengaluru-yakshagana-festival__IMG_0005-1-scaled.jpg",
+    "credit": "Pranav Foundation"
+  },
+  "quote-photo": {
+    "src": "/homepage/photos/quote-srisri.webp",
+    "grade": "C",
+    "ratio": "1 / 1",
+    "focal": "50% 35%",
+    "alt": "Gurudev Sri Sri Ravishankar, Founder of The Art of Living International Centre",
+    "source": "logos/logo-3-NCC.png (cropped from a testimonial card; the original is a small, low-resolution thumbnail)",
+    "credit": "Pranav Foundation"
+  }
+}

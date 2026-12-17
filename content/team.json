@@ -1,0 +1,132 @@
+{
+  "trustees": [
+    {
+      "name": "Rakesh Rai",
+      "qualification": "B.E",
+      "role": "Founder President",
+      "photo": "/homepage/photos/team/our-team__Rakesh.webp"
+    },
+    {
+      "name": "Nagaraj Hebbal",
+      "qualification": "B.E",
+      "role": "Founder Secretary",
+      "photo": "/homepage/photos/team/our-team__Amith.webp"
+    },
+    {
+      "name": "Rakshith K P",
+      "qualification": "B.Com",
+      "role": "Trustee",
+      "photo": "/homepage/photos/team/our-team__rakshith-kp-1.webp"
+    },
+    {
+      "name": "Manjunath Bhat",
+      "qualification": "MBA",
+      "role": "Trustee",
+      "photo": "/homepage/photos/team/our-team__manjunath-b.webp"
+    },
+    {
+      "name": "Dr. Anuradha M",
+      "qualification": "BAMS",
+      "role": "Trustee",
+      "photo": "/homepage/photos/team/our-team-2__anuradha-m.webp"
+    },
+    {
+      "name": "Gururanjan P",
+      "qualification": "B.E",
+      "role": "Trustee",
+      "photo": "/homepage/photos/team/our-team-2__gururanjan.webp"
+    },
+    {
+      "name": "Nethra N",
+      "qualification": "B.Com, MID",
+      "role": "Trustee",
+      "photo": "/homepage/photos/team/our-team-2__nethra.webp"
+    },
+    {
+      "name": "Vishnu Katti",
+      "qualification": "B.E",
+      "role": "Trustee",
+      "photo": "/homepage/photos/team/our-team__vishnu-katti1.webp"
+    },
+    {
+      "name": "Archana Joshi",
+      "qualification": "M.Com",
+      "role": "Trustee",
+      "photo": "/homepage/photos/team/our-team__archana-joshi.webp"
+    },
+    {
+      "name": "Mahesh Kumar",
+      "qualification": "",
+      "role": "Trustee",
+      "photo": "/homepage/photos/team/our-team-2__mahesh.webp"
+    }
+  ],
+  "team": [
+    {
+      "name": "Karthik Bhat",
+      "qualification": "MCJ",
+      "role": "Media and Communication, Program Executive",
+      "photo": "/homepage/photos/team/our-team-2__karthik-bhat-1.webp"
+    },
+    {
+      "name": "Gayathri M",
+      "qualification": "B.Com",
+      "role": "Office Admin",
+      "photo": "/homepage/photos/team/our-team-2__gayathri.webp"
+    },
+    {
+      "name": "Prajwal",
+      "qualification": "B.E",
+      "role": "Program Executive",
+      "photo": "/homepage/photos/team/our-team__Prajwal.webp"
+    },
+    {
+      "name": "Rakhendu Kanakaveedu",
+      "qualification": "MBA",
+      "role": "Program Executive",
+      "photo": "/homepage/photos/team/our-team-2__rakhendu-k.webp"
+    }
+  ],
+  "advisory": [
+    {
+      "name": "Prof. Dr. Ashok S. Alur",
+      "role": "Honorable Vice Chancellor, Kodagu University, Government of Karnataka",
+      "photo": "/homepage/photos/team/advisory-board__ashok-alur.webp"
+    },
+    {
+      "name": "Padmashri Harekala Hajabba",
+      "role": "Padmashri Awardee, Founder, Govt Higher Primary School, Mangalore",
+      "photo": "/homepage/photos/team/our-team-2__Harekala-Hajabba-Advisor.webp"
+    },
+    {
+      "name": "Sri R Prasad",
+      "role": "Trustee, Art Of Living Centre – Sri Sri Naisargik, Bengaluru; MD, Megha Agrotech Pvt. Ltd.",
+      "photo": "/homepage/photos/team/our-team-2__R-Prasad-advisor.webp"
+    },
+    {
+      "name": "Sri Prasad Joshi",
+      "role": "Semiconductor Industry Leader & Executive Council Member, IESA Bangalore Chapter",
+      "photo": "/homepage/photos/team/our-team-2__prasad-joshi-advisor.webp"
+    },
+    {
+      "name": "Dr. Uma B V",
+      "role": "Dean, Student Affairs & Welfare, RV College of Engineering, Bengaluru",
+      "photo": "/homepage/photos/team/advisory-board__uma-advisor.webp"
+    },
+    {
+      "name": "Sri S Jayaraman",
+      "role": "Founder Trustee, Nayanajyothi Trust",
+      "photo": "/homepage/photos/team/our-team-2__S-Jayaraman-adv.webp"
+    },
+    {
+      "name": "Dr. Sahana B",
+      "role": "Assistant Professor, RV College of Engineering, Bengaluru",
+      "photo": "/homepage/photos/team/our-team-2__Sahana-Advisor.webp"
+    },
+    {
+      "name": "Dr. Purushottam Bung",
+      "role": "Director & Professor, RV Institute of Management, Bengaluru",
+      "photo": "/homepage/photos/team/Purushottam-Bung-Advisor.webp"
+    }
+  ]
+}

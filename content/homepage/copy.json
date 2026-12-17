@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "name": "Pranav Foundation",
+    "tagline": "Create difference for betterment",
+    "address": "#196, 1st Floor, Arakere Gate, Bannerghatta Main Road, Bengaluru, KA 560076",
+    "phones": [
+      "+91 86608 45752",
+      "+91 94497 46795"
+    ],
+    "emails": [
+      "info@pranavfoundation.org",
+      "secretary@pranavfoundation.org"
+    ]
+  },
+  "nav": [
+    {
+      "label": "About us",
+      "href": "/about"
+    },
+    {
+      "label": "Our work",
+      "href": "/our-work"
+    },
+    {
+      "label": "Stories",
+      "href": "/stories"
+    },
+    {
+      "label": "Videos",
+      "href": "/videos"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery"
+    },
+    {
+      "label": "Get involved",
+      "href": "/get-involved"
+    },
+    {
+      "label": "Contact us",
+      "href": "/contact"
+    }
+  ],
+  "hero": {
+    "preWord": "One ",
+    "accentWord": "bridge",
+    "postWord": " can change a village.",
+    "sub": "Health, education, environment and culture — real projects for underserved communities across Karnataka.",
+    "caption": "Pranava Sethu, Athyadi"
+  },
+  "believe": {
+    "word": "We open doors",
+    "headline": "We build the specific thing a community is missing.",
+    "mission": "A dialysis machine. A digital classroom. A footbridge over a river that cut a village off for thirty years. Pranav Foundation works grassroots-first, project by project, across health, education, environment and culture.",
+    "founded": "Registered as a charitable trust on 26 April 2021, one day before India's second COVID-19 lockdown."
+  },
+  "reel": {
+    "lead": "Real projects,",
+    "highlight": "real communities."
+  },
+  "feature": {
+    "eyebrow": "Smart Shala",
+    "title": "A digital classroom changes a whole school",
+    "body": "Pranav Foundation has set up digital classrooms, computer labs and RO water plants in government schools across rural and tribal Karnataka, reaching children in schools across the state.",
+    "cta": "See our education work"
+  },
+  "parallax": {
+    "statement": "In 2024, we opened the Pranava Sethu footbridge over the Umble River — ending thirty years of isolation for the villagers of Athyadi.",
+    "source": "\"Pranava Sethu: Bridging the Gap and Transforming Lives in Athyadi\", pranavfoundation.org, Aug 2024"
+  },
+  "donate": {
+    "title": "Your contribution funds the next project",
+    "body": "Pranav Foundation funds dialysis machines, digital classrooms, flood relief and environmental projects directly — grassroots-first, with no middle layer.",
+    "cta": "Donate now"
+  },
+  "whatWeDo": [
+    {
+      "key": "health",
+      "label": "Health",
+      "motif": "drop",
+      "color": "orange",
+      "body": "Free dialysis for underprivileged patients at government hospitals across Karnataka — ongoing, regular dialysis cycles delivered at multiple centres."
+    },
+    {
+      "key": "education",
+      "label": "Education",
+      "motif": "book",
+      "color": "yellow",
+      "body": "Digital classrooms, computer labs and RO water plants in rural and tribal government schools — reaching children across Karnataka, with more schools added each year."
+    },
+    {
+      "key": "environment",
+      "label": "Environment",
+      "motif": "sapling",
+      "color": "leaf",
+      "body": "Restoring ponds, lakes and parks, plantation drives and waste-management projects — including a Swachh Bharat Abhiyan door-to-door waste collection programme serving local households."
+    },
+    {
+      "key": "culture",
+      "label": "Culture",
+      "motif": "diya",
+      "color": "deep-green",
+      "body": "Supporting Yakshagana, Kannada Rajyotsava events and Bharatanatya — keeping regional art, tradition and language alive for the communities that carry them."
+    }
+  ],
+  "quote": {
+    "text": "“Pranav” means Omkara, symbolizing the universe. A group of young people has united under Pranav Foundation, dedicating themselves to the Swachh Bharat Abhiyan in the villages around Agra Gram Panchayath. Their efforts are commendable, and I truly appreciate their work.",
+    "name": "Gurudev Sri Sri Ravishankar",
+    "title": "Founder, The Art of Living International Centre, Bangalore"
+  },
+  "latestHeading": {
+    "title": "Latest from Pranav Foundation",
+    "cta": "Browse more stories"
+  },
+  "whereNext": {
+    "title": "Where next?",
+    "columns": [
+      {
+        "heading": "Why Pranav Foundation?",
+        "body": "A charitable trust founded in 2021, working grassroots-first across health, education, environment and culture in Karnataka."
+      },
+      {
+        "heading": "What we do",
+        "body": "Dialysis centres, Smart Shala digital classrooms, environmental restoration and cultural programmes — real, local projects."
+      },
+      {
+        "heading": "How you can help",
+        "body": "Donate, volunteer, or partner with us as a business or institution."
+      }
+    ]
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Team & Advisory Board",
+        "href": "/team"
+      },
+      {
+        "label": "Transparency",
+        "href": "/transparency"
+      },
+      {
+        "label": "Testimonials",
+        "href": "/testimonials"
+      },
+      {
+        "label": "Supporters",
+        "href": "/supporters"
+      },
+      {
+        "label": "FAQs",
+        "href": "/faqs"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund"
+      },
+      {
+        "label": "Contact us",
+        "href": "/contact"
+      }
+    ],
+    "socials": [
+      {
+        "label": "Facebook",
+        "href": "https://www.facebook.com/pranavfoundationindia/"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/pranavfoundation"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/pranav-foundation-15335522b/"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/@pranavfoundation2242"
+      }
+    ]
+  }
+}

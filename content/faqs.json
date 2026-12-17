@@ -1,0 +1,88 @@
+[
+  {
+    "group": "General",
+    "items": [
+      {
+        "q": "How old is Pranav Foundation?",
+        "a": "Pranav Foundation was established in 2021, as a charitable trust registered under the Indian Trusts Act 1882."
+      },
+      {
+        "q": "Who are the people behind Pranav Foundation?",
+        "a": "Pranav Foundation was founded by a group of young people who felt it was their social responsibility to give back to society. It is professionally managed by a Board of Trustees and a program team — see our Team & Advisory Board page."
+      },
+      {
+        "q": "What is the working model of Pranav Foundation?",
+        "a": "Pranav Foundation works under two models: Civil Society Venture Philanthropy (CSVP), where we identify, handhold and build the capacity of genuine grassroots NGOs; and Outreach, where we run development interventions directly, for programmes that need intensive, long-term, on-the-ground participation."
+      },
+      {
+        "q": "How can an NGO apply for assistance?",
+        "a": "Please write to us directly (see Contact Us) with details of your organisation and the area you work in. We also post notices when we're looking for a partner in a specific geography."
+      },
+      {
+        "q": "How can one associate with the organization?",
+        "a": "We've received support over the years from individuals, private and public-sector companies, development agencies, educational institutions and public figures. Visit our Contact or Get Involved pages for the ways you can take part."
+      },
+      {
+        "q": "Does Pranav Foundation provide volunteering opportunities?",
+        "a": "Yes — see our Get Involved page for current ways to volunteer, or write to us directly about an area you're interested in."
+      },
+      {
+        "q": "Can I volunteer over weekends or for just a few months?",
+        "a": "Most of our programmes are long-term, so we generally ask for an ongoing commitment. That said, event days — health camps, clean-up drives, cultural events — are a good way to start."
+      },
+      {
+        "q": "Does Pranav Foundation work only in Karnataka?",
+        "a": "Our current programmes are concentrated in Karnataka, particularly Uttara Kannada, Dakshina Kannada, Kodagu and Bengaluru districts."
+      },
+      {
+        "q": "Is the website safe for online payments?",
+        "a": "Any payment option on this site goes through a recognised third-party payment gateway. We do not store your card or bank details ourselves."
+      },
+      {
+        "q": "How is donor information kept safe?",
+        "a": "We do not share donor data with external agencies. Records are kept on a protected, access-controlled system, with access limited to authorised staff."
+      }
+    ]
+  },
+  {
+    "group": "Donations",
+    "items": [
+      {
+        "q": "What kind of projects does Pranav Foundation fund?",
+        "a": "Educational, cultural, health and environmental programmes. We don't work with religious groups or political parties, and we don't provide direct financial assistance to individuals — we support apolitical, non-religious grassroots work."
+      },
+      {
+        "q": "How does Pranav Foundation choose which NGOs or projects to support?",
+        "a": "We look for dedicated grassroots organisations working with underserved communities who want to make a difference but may lack the capacity to fundraise or operate at scale on their own."
+      },
+      {
+        "q": "How can I donate to Pranav Foundation?",
+        "a": "See our Donate page for current ways to give, or write to us at donation@pranavfoundation.org with any questions."
+      },
+      {
+        "q": "How are programme results measured?",
+        "a": "We track progress through an internal programme-management system, with regular qualitative and quantitative review, and periodic external evaluation."
+      },
+      {
+        "q": "What will Pranav Foundation do with my donation?",
+        "a": "Once a donation is reconciled, it is allocated to the specific programme it was intended for. Utilisation is monitored and audited internally."
+      },
+      {
+        "q": "Does Pranav Foundation accept donations in USD or other foreign currencies?",
+        "a": "Not currently — the Foundation does not hold an FCRA account for international donations at this time. We accept donations in India by cheque, demand draft, or online payment gateway."
+      },
+      {
+        "q": "How much should I donate?",
+        "a": "There's no minimum or suggested amount — any contribution helps. See our Our Work pages for where your donation could go."
+      },
+      {
+        "q": "Can I donate in kind (books, stationery, equipment)?",
+        "a": "Yes, where an active programme has a current need for it. Please ask us before sending anything, so we can confirm it's needed."
+      },
+      {
+        "q": "Do you issue donation receipts?",
+        "a": "Yes, a receipt is issued to every donor. Please get in touch if you need a duplicate copy."
+      }
+    ]
+  }
+]
